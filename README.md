@@ -9,12 +9,6 @@
   Founder & CEO of <a href="https://oreece.com"><b>Oreece</b></a> – delivering innovative tech and marketing solutions that drive business growth.
 </p>
 
-<p>
-  Creator of: <br/>
-  🌿 <a href="https://tafella.com"><b>Tafella</b></a> – A nature-inspired villa and lifestyle experience <br/>
-  👗 <a href="https://dracee.com"><b>Dracee</b></a> – A sustainable fashion label <br/>
-</p>
-
 <p><i>
   "My mission? To bridge innovation and sustainability and build impactful solutions that matter."
 </i></p>
