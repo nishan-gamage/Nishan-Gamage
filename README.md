@@ -79,9 +79,9 @@
 
 ## 🎓 Education
 
+- **Master of Business Informatics - Business Analytics** – Yoobee College of Creative Innovation - Auckland 
 - **BSc (Hons) in Software Engineering** – London Metropolitan University  
-- **HND in Software Engineering** – ESOFT Metro Campus  
-- **Diploma in Music** – Bathkande University of Lucknow  
+- **HND in Software Engineering** – ESOFT Metro Campus   
 
 ---
 
@@ -92,14 +92,6 @@
 - 🧑‍💻 Web Design Specialist Certification  
 - 🎨 Canva – Marketing with Canva  
 - 📈 Google Project Management  
-
----
-
-## 🧩 Key Projects
-
-- 🌐 [Oreece](https://oreece.com) – Innovative tech & marketing agency  
-- 🌿 [Tafella](https://tafella.com) – Hospitality meets eco-living  
-- 👗 [Dracee](https://dracee.com) – Sustainable fashion for conscious living  
 
 ---
 
